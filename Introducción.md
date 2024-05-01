@@ -1,4 +1,3 @@
-# Introducción
 La introducción de la Especificación de requisitos de software (SRS) debe proporcionar una
 vista general de la SRS. Debe incluir el objetivo, el alcance, las definiciones y acrónimos, las
 referencias, y la vista general del SRS.
