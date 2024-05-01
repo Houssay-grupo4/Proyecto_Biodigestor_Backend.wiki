@@ -1,4 +1,4 @@
-#### Nombre: _Paz Santangelo_  
+#### 1. Nombre: _Paz Santangelo_  
 
 #### Rol: _Scrum Master | Full Stack Developer_              
 
@@ -8,7 +8,7 @@
 ***
 
 
-#### Nombre: _Alejandro Santangelo_  
+#### 2. Nombre: _Alejandro Santangelo_  
 
 #### Rol: _Backend Developer_              
 
@@ -19,7 +19,7 @@
 ***
 
 
-#### Nombre: _Chiara Seco_  
+#### 3. Nombre: _Chiara Seco_  
 
 #### Rol: _Frontend Developer_              
 
@@ -29,7 +29,7 @@
 ***
 
 
-#### Nombre: _Roxana Mancuello_  
+#### 4. Nombre: _Roxana Mancuello_  
 
 #### Rol: _Frontend Developer_              
 
