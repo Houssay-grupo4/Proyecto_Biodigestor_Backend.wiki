@@ -1,1 +1,0 @@
-Evolución previsible del sistema
