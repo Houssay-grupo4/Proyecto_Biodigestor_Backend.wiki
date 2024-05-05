@@ -1,6 +1,6 @@
 
 
-[[1. Funcionalidad del Producto]] 
+[[2.1 Funcionalidad del Producto]] 
 
 2. Características de los Usuarios
 
