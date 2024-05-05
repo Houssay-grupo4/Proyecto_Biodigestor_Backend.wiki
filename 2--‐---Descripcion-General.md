@@ -1,9 +1,11 @@
-Funcionalidad del Producto
 
-Características de los Usuarios
 
-Restricciones
+1. Funcionalidad del Producto 
 
-Suposiciones y Dependencias
+2. Características de los Usuarios
 
-Evolución previsible del Sistema
+3. Restricciones
+
+4. Suposiciones y Dependencias
+
+5. Evolución previsible del Sistema
